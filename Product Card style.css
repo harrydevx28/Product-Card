@@ -1,0 +1,152 @@
+ @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        body {
+            background-color: rgb(205, 220, 226);
+        }
+
+        .cardbox {
+            border: 1px solid;
+            width: 400px;
+            height: 722px;
+            border-radius: 15px;
+            margin: 120px 400px;
+            box-shadow: 0px 0px 20px 3px;
+            overflow: hidden;
+            background-color: white;
+            
+        }
+
+        .hcloth {
+            font-family: anton;
+            color: rgba(119, 79, 255);
+            font-size: 35px;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            top: 10px;
+        }
+
+        .pcloth {
+            font-family: poppins;
+            /* width: 289px; */
+            text-align: center;
+            padding: 0px 54px;
+        }
+
+        .img {
+            text-align: center;
+            ;
+        }
+
+        img {
+            border-radius: 15px;
+            width: 312px;
+            height: 274px;
+        }
+
+        .price {
+            font-family: anton;
+            font-size: 37px;
+            margin: 10px;
+            padding: 0px 32px;
+            display: inline-block;
+        }
+
+        .str {
+            font-size: 31px;
+            position: relative;
+            top: -12px;
+            right: -71px;
+        }
+
+        .str3 {
+            color: gold;
+        }
+
+        .quantity {
+            font-family: poppins;
+            font-size: 20px;
+            text-align: right;
+            position: relative;
+            top: -11px;
+            left: -42px;
+        }
+
+        .min {
+            color: rgb(209, 209, 209);
+            outline: 1px solid rgb(209, 209, 209);
+            border-radius: 8px;
+            padding: 0px 8px;
+            margin: 0px 8px;
+        }
+
+        .num {
+            font-size: 15px;
+        }
+
+        .max {
+            color: rgb(209, 209, 209);
+            outline: 1px solid rgb(209, 209, 209);
+            border-radius: 8px;
+            padding: 0px 8px;
+            margin: 0px 8px;
+        }
+
+        .sheading {
+            font-family: poppins;
+            font-size: 17px;
+            padding: 0px 38px;
+            margin: 0px 0px;
+        }
+
+        .size {
+            font-family: poppins;
+            font-size: 16px;
+            padding: 0px 38px;
+            word-spacing: 23px;
+        }
+
+        .dull {
+            color: rgb(190, 190, 190);
+        }
+
+        .mainsize{
+            position: relative;
+            top: -17px;
+        }
+
+        .img2 {
+            width: 69px;
+            height: 31px;
+            padding: 0px 34px;
+            size: 40px;
+            position: relative;
+            top: -18px;
+        }
+
+        .color {
+            position: relative;
+            top: -14px;
+        }
+
+        .pcolors {
+            font-family: poppins;
+            padding: 0px 38px
+        }
+
+        .button {
+            text-align: center;
+        }
+
+        button {
+            background-color: rgb(255 180 16);
+            color: rgb(19 39 50);
+            font-family: anton;
+            font-size: 25px;
+            border: none;
+            width: 420px;
+            height: 65px;
+            position: relative;
+            top: -18px;
+            cursor: pointer;
+        }
